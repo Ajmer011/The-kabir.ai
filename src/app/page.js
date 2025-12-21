@@ -1,8 +1,5 @@
-export default function HomePage() {
-  return (
-    <div>
-      <h1 className="text-2xl font-bold">Home Page</h1>
-      <p>Welcome to Next.js smart navigation.</p>
-    </div>
-  );
+import HomePage from "@/components/home/page";
+
+export default function Page() {
+  return <HomePage />;
 }
