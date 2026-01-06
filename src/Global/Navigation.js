@@ -24,7 +24,7 @@ export default function Navigation() {
 
 
         {/* Desktop Menu */}
-        <ul className="hidden md:flex gap-8 text-[16px] font-medium text-black pr-1)">
+        <ul className="hidden md:flex gap-8 text-[16px] font-medium text-black pr-1) ">
           <li><Link href="/" className="hover:text-[#c2634b] duration-300">Home</Link></li>
           <li><Link href="/about" className="hover:text-[#c2634b] duration-300">About</Link></li>
           <li><Link href="/map" className="hover:text-[#c2634b] duration-300">Explore History</Link></li>

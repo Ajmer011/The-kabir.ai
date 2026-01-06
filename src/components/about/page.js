@@ -33,19 +33,19 @@ const teamMembers = [
 const testimonials = [
   {
     quote:
-      "Project Kabir transformed my understanding of Agra's monuments.",
+      "Project Kabir transformed my understanding of Agra's monuments. The historical context and stories they provide add so much depth to these already magnificent sites.",
     author: "Rahul Malhotra",
     role: "History Enthusiast",
   },
   {
     quote:
-      "An invaluable resource for teaching cultural heritage.",
+      "As a teacher, I've found Project Kabir to be an invaluable resource for educating students about our cultural heritage in an engaging way.",
     author: "Sunita Verma",
     role: "History Teacher",
   },
   {
     quote:
-      "The interactive map enhanced my appreciation of monuments.",
+      "The interactive map feature made planning my visit to Agra so much easier, and the historical context enhanced my appreciation of each monument.",
     author: "James Wilson",
     role: "International Tourist",
   },
@@ -74,12 +74,17 @@ export default function About() {
 
       {/* MISSION */}
       <section className="py-20 bg-white text-center px-6">
-        <div className="max-w-3xl mx-auto">
+        <div className="max-w-3xl mx-auto text-black">
           <h2 className="text-3xl font-bold mb-6">Our Mission</h2>
-          <p className="text-gray-600 mb-4">
-            Project Kabir bridges historical heritage with contemporary
-            audiences using immersive digital experiences.
-          </p>
+            <p>
+        Project Kabir aims to bridge the gap between rich historical heritage and contemporary audiences by leveraging
+        technology to create immersive, educational experiences. We believe that understanding our past is essential to
+        appreciating our present and building our future.
+      </p>
+      <p>
+        Through interactive maps, curated historical content, and engaging storytelling, we strive to make cultural
+        heritage accessible to everyone—from local residents to international visitors, from students to scholars.
+      </p>
           <p className="text-gray-600">
             We make cultural heritage accessible to students, scholars,
             locals, and global travelers.
@@ -89,22 +94,23 @@ export default function About() {
 
       {/* VISION & VALUES */}
       <section className="py-20 bg-gray-100 px-6">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 text-black">
           <div>
-            <h2 className="text-3xl font-bold mb-4">Our Vision</h2>
-            <p className="text-gray-600 leading-relaxed">
-              A world where historical knowledge is preserved digitally,
-              democratized, and shared through engaging technology.
+            <h2 className="text-4xl font-bold mb-4 underline decoration-orange-600 decoration-4">Our Vision</h2>
+            <p className="text-2xl text-gray-600 leading-relaxed">
+             We envision a world where historical knowledge is democratized and made engaging through technology, where
+            cultural heritage is preserved digitally for future generations, and where every monument tells its complete
+            story to all who wish to listen.
             </p>
           </div>
 
           <div>
-            <h2 className="text-3xl font-bold mb-6">Our Values</h2>
+            <h2 className="text-4xl font-bold mb-6 underline decoration-orange-600 decoration-4">Our Values</h2>
             <ul className="space-y-4 text-gray-700">
-              <li>🏛️ <strong>Preservation</strong> – Cultural heritage protection</li>
-              <li>🔍 <strong>Accuracy</strong> – Scholarly research</li>
-              <li>🌐 <strong>Accessibility</strong> – Open to everyone</li>
-              <li>💡 <strong>Innovation</strong> – Tech-driven storytelling</li>
+              <li>🏛️ <strong>Preservation</strong> Documenting and digitally preserving our cultural heritage for future generations</li>
+              <li>🔍 <strong>Accuracy</strong> Committing to historical accuracy and scholarly research in all our content</li>
+              <li>🌐 <strong>Accessibility</strong>Making historical knowledge accessible to people of all backgrounds</li>
+              <li>💡 <strong>Innovation</strong>Using technology to create engaging, interactive historical experiences</li>
             </ul>
           </div>
         </div>
@@ -144,11 +150,11 @@ export default function About() {
 
       {/* TEAM */}
       <section className="py-20 bg-white px-6">
-        <h2 className="text-3xl font-bold text-center mb-12">
+        <h2 className="text-3xl font-bold text-center mb-12 text-black">
           Our Team
         </h2>
 
-        <div className="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-black">
           {teamMembers.map((m) => (
             <div
               key={m.name}
@@ -169,11 +175,11 @@ export default function About() {
 
       {/* TESTIMONIALS */}
       <section className="py-20 bg-gray-100 px-6">
-        <h2 className="text-3xl font-bold text-center mb-12">
+        <h2 className="text-3xl font-bold text-center mb-12 text-black">
           What People Say
         </h2>
 
-        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 text-black">
           {testimonials.map((t, i) => (
             <div
               key={i}
@@ -189,7 +195,7 @@ export default function About() {
 
       {/* CTA */}
       <section className="py-20 bg-white text-center px-6">
-        <h2 className="text-3xl font-bold mb-4">
+        <h2 className="text-3xl font-bold mb-4 text-black">
           Join Us on this Journey
         </h2>
         <p className="mb-8 text-gray-600">

@@ -6,7 +6,9 @@ import Link from "next/link";
 export default function HomePage() {
   useEffect(() => {
     setTimeout(() => {
-      document.getElementById("loader")?.classList.add("opacity-0", "pointer-events-none");
+      document
+        .getElementById("loader")
+        ?.classList.add("opacity-0", "pointer-events-none");
     }, 2000);
   }, []);
 
@@ -59,11 +61,11 @@ export default function HomePage() {
       {/* FEATURES */}
       <section className="py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6 text-center">
-          <h2 className="text-4xl font-bold mb-16">
+          <h2 className="text-4xl font-bold mb-16 text-black">
             Explore Project Kabir
           </h2>
 
-          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 text-black">
             {[
               "Historical Context",
               "Interactive Map",
@@ -85,28 +87,212 @@ export default function HomePage() {
       </section>
 
       {/* TIMELINE */}
-      <section className="py-24">
-        <div className="max-w-5xl mx-auto px-6">
-          <h2 className="text-4xl font-bold text-center mb-16">
-            Historical Timeline
-          </h2>
+            {/* HISTORICAL TIMELINE (NEW DESIGN) */}
+      <section className="py-24 bg-white">
+        <div className="max-w-6xl mx-auto px-6">
 
-          <div className="space-y-10">
+          {/* Heading */}
+          <div className="text-center mb-20">
+            <h2 className="text-4xl font-bold text-black">
+              Historical Timeline
+            </h2>
+            <div className="w-14 h-[3px] bg-[#c2634b] mx-auto my-4 text-black" />
+            <p className="text-gray-600">
+              Key moments in rich historical past
+            </p>
+          </div>
+
+          {/* Timeline */}
+          <div className="relative">
+            {/* Center Line */}
+            <div className="absolute left-1/2 top-0 h-full w-[2px] bg-gray-200 -translate-x-1/2 text-black" />
+
+            {/* ITEM 1 */}
+            <div className="relative mb-20 flex justify-end pr-10 text-black">
+              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6">
+                <span className="text-sm font-semibold text-[#c2634b]">
+                  1565
+                </span>
+                <h3 className="text-lg font-semibold mt-2">
+                  Construction of Agra Fort Begins
+                </h3>
+                <p className="text-gray-600 mt-2 text-sm">
+                  Emperor Akbar initiated the construction of the Agra Fort using
+                  red sandstone.
+                </p>
+              </div>
+
+              {/* Dot */}
+              <span className="absolute right-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
+            </div>
+
+            {/* ITEM 2 */}
+            <div className="relative mb-20 flex justify-start pl-10">
+              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6 text-black">
+                <span className="text-sm font-semibold text-[#c2634b]">
+                  1631
+                </span>
+                <h3 className="text-lg font-semibold mt-2">
+                  Taj Mahal Construction Begins
+                </h3>
+                <p className="text-gray-600 mt-2 text-sm">
+                  Shah Jahan began building the Taj Mahal as a memorial to his
+                  wife Mumtaz Mahal.
+                </p>
+              </div>
+
+              <span className="absolute left-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
+            </div>
+
+            {/* ITEM 3 */}
+            <div className="relative mb-20 flex justify-end pr-10">
+              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6 text-black">
+                <span className="text-sm font-semibold text-[#c2634b]">
+                  1648
+                </span>
+                <h3 className="text-lg font-semibold mt-2">
+                  Completion of Taj Mahal
+                </h3>
+                <p className="text-gray-600 mt-2 text-sm">
+                  The main mausoleum of the Taj Mahal was completed after
+                  17 years of construction.
+                </p>
+              </div>
+
+              <span className="absolute right-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
+            </div>
+
+            {/* ITEM 4 */}
+            <div className="relative flex justify-start pl-10">
+              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6 text-black">
+                <span className="text-sm font-semibold text-[#c2634b]">
+                  1658
+                </span>
+                <h3 className="text-lg font-semibold mt-2">
+                  Shah Jahan Imprisoned
+                </h3>
+                <p className="text-gray-600 mt-2 text-sm">
+                  Shah Jahan was imprisoned in Agra Fort by his son Aurangzeb,
+                  where he spent his final years.
+                </p>
+              </div>
+
+              <span className="absolute left-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+            {/* EXPERIENCE THE GRANDEUR */}
+      <section className="py-24 bg-gradient-to-r from-[#ffd1c1] to-[#ffbfa9]">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-14">
+            
+            {/* LEFT – IMAGE CARD */}
+            <div className="bg-[#f9eeee] rounded-3xl shadow-2xl p-10 flex items-center justify-center">
+              <img
+                src="/taj_mahal.jpg"
+                alt="Taj Mahal 3D"
+                className="max-w-full hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+
+            {/* RIGHT – CONTENT */}
+            <div>
+              <h2 className="text-4xl font-bold text-black mb-4">
+                Experience the Grandeur
+              </h2>
+
+              <div className="w-14 h-[3px] bg-[#c2634b] mb-6" />
+
+              <p className="text-gray-700 text-lg max-w-md mb-8 leading-relaxed">
+                Immerse yourself in the architectural marvels of India with our
+                interactive guides and detailed histories of each monument.
+              </p>
+
+              <Link
+                href="/map"
+                className="inline-block px-8 py-4 bg-[#c2634b] text-white font-semibold rounded-md hover:bg-[#b55a44] transition"
+              >
+                Start Exploring
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      {/* FEATURED MONUMENTS */}
+      <section className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-black">
+              Featured Monuments
+            </h2>
+            <div className="w-14 h-[3px] bg-[#c2634b] mx-auto my-4" />
+            <p className="text-gray-600">
+              Explore iconic historical sites that define cultural landscape
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
             {[
-              ["1565", "Construction of Agra Fort Begins"],
-              ["1631", "Taj Mahal Construction Begins"],
-              ["1648", "Completion of Taj Mahal"],
-              ["1658", "Shah Jahan Imprisoned"],
-            ].map(([year, title]) => (
-              <div key={year} className="flex gap-6">
-                <div className="text-[#c2634b] font-bold text-xl w-20">
-                  {year}
+              {
+                title: "Taj Mahal",
+                location: "Agra, Uttar Pradesh",
+                image: "/taj_mahal.jpg",
+                desc:
+                  "An ivory-white marble mausoleum built by Emperor Shah Jahan.",
+              },
+              {
+                title: "Agra Fort",
+                location: "Agra, Uttar Pradesh",
+                image: "/agra_fort.jpg",
+                desc:
+                  "The main residence of the Mughal emperors until 1638.",
+              },
+              {
+                title: "Fatehpur Sikri",
+                location: "Near Agra, Uttar Pradesh",
+                image: "/fatehpur.jpg",
+                desc:
+                  "Founded by Emperor Akbar and served briefly as Mughal capital.",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="group bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-3 hover:shadow-2xl transition-all duration-300"
+              >
+                <div className="relative h-56 overflow-hidden">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <span className="absolute top-4 right-4 bg-[#c2634b] text-white text-xs px-3 py-1 rounded">
+                    Mughal Era
+                  </span>
                 </div>
-                <div>
-                  <h3 className="font-semibold text-lg">{title}</h3>
-                  <p className="text-gray-600">
-                    Key milestone in Mughal history.
+
+                <div className="p-6">
+                  <h3 className="text-xl font-semibold text-black mb-1">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm text-gray-500 mb-4">
+                    📍 {item.location}
                   </p>
+                  <p className="text-gray-600 text-sm">{item.desc}</p>
+
+                  <div className="flex justify-between items-center mt-6 text-sm">
+                    <span className="text-[#c2634b] font-medium cursor-pointer hover:underline">
+                      View Details →
+                    </span>
+                    <span className="text-blue-600 cursor-pointer hover:underline">
+                      Locate
+                    </span>
+                  </div>
                 </div>
               </div>
             ))}
@@ -114,7 +300,106 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CTA */}
+      {/* LATEST STORIES */}
+      <section className="py-24 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-black">
+              Latest Stories
+            </h2>
+            <div className="w-14 h-[3px] bg-[#c2634b] mx-auto my-4" />
+            <p className="text-gray-600">
+              Explore our blog for historical insights and cultural tales
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+            {[
+              {
+                title:
+                  "The Untold Stories of Taj Mahal's Architecture",
+                image: "/taj_architecture.jpg",
+                tags: ["Architecture", "History"],
+                date: "May 15, 2023",
+                author: "Priya Singh",
+                desc:
+                  "Discover the hidden architectural details and symbolism within the world’s most famous mausoleum.",
+              },
+              {
+                title:
+                  "Cultural Influences on Mughal Monument Designs",
+                image: "/mughal_designs.jpg",
+                tags: ["Culture", "Architecture"],
+                date: "April 22, 2023",
+                author: "Rahul Verma",
+                desc:
+                  "Exploring how Persian, Indian, and Islamic traditions merged to shape Mughal identity.",
+              },
+              {
+                title:
+                  "A Day in the Life of Shah Jahan's Court",
+                image: "/shahjahan_court.jpg",
+                tags: ["History", "Lifestyle"],
+                date: "March 10, 2023",
+                author: "Anjali Kapoor",
+                desc:
+                  "Reimagining daily proceedings and cultural life inside the royal Mughal court.",
+              },
+            ].map((blog) => (
+              <div
+                key={blog.title}
+                className="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-3 hover:shadow-2xl transition-all duration-300"
+              >
+                <img
+                  src={blog.image}
+                  alt={blog.title}
+                  className="h-56 w-full object-cover"
+                />
+
+                <div className="p-6">
+                  <div className="flex gap-2 mb-4">
+                    {blog.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="text-xs px-3 py-1 rounded bg-[#fdeae4] text-[#c2634b]"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  <h3 className="text-xl font-semibold text-black mb-3">
+                    {blog.title}
+                  </h3>
+
+                  <p className="text-sm text-gray-500 mb-4">
+                    {blog.date} · {blog.author}
+                  </p>
+
+                  <p className="text-gray-600 text-sm mb-6">
+                    {blog.desc}
+                  </p>
+
+                  <span className="text-[#c2634b] font-medium cursor-pointer hover:underline">
+                    Read More →
+                  </span>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center mt-14">
+            <Link
+              href="/blog"
+              className="inline-block px-10 py-4 border border-[#c2634b] text-[#c2634b] rounded-md font-medium hover:bg-[#c2634b] hover:text-white transition"
+            >
+              View All Articles
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA
       <section className="py-24 bg-gradient-to-r from-[#ffb09c] to-[#ffd6cc] text-center">
         <h2 className="text-4xl font-bold mb-6">
           Experience the Grandeur
@@ -128,7 +413,53 @@ export default function HomePage() {
         >
           Start Exploring
         </Link>
+      </section> */}
+
+
+            {/* TAKE KABIR WITH YOU */}
+      <section className="py-24 bg-[#c2634b]">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0f1115] via-[#141823] to-[#0b0d12] p-12 md:p-16 flex flex-col md:flex-row items-center gap-12">
+            
+            {/* LEFT CONTENT */}
+            <div className="flex-1 text-white">
+              <h2 className="text-4xl font-bold mb-6">
+                Take Kabir With You
+              </h2>
+              <p className="text-gray-300 max-w-md mb-8 leading-relaxed">
+                Download our mobile app to explore historical monuments on the go
+                with guided tours, audio narrations, and interactive experiences.
+              </p>
+
+              <div className="flex gap-4">
+                <img
+                  src="/app_store.png"
+                  alt="App Store"
+                  className="h-12 cursor-pointer hover:scale-105 transition"
+                />
+                <img
+                  src="/playstore_badge.png"
+                  alt="Google Play"
+                  className="h-12 cursor-pointer hover:scale-105 transition"
+                />
+              </div>
+            </div>
+
+            {/* RIGHT MOBILE MOCKUP */}
+            <div className="relative flex-1 flex justify-center">
+              <div className="relative w-[220px] md:w-[260px] rotate-6">
+                <img
+                  src="https://cdn.dribbble.com/userupload/42004042/file/original-a6c87713eb94d004ee47b534492073d7.gif"
+                  alt="Mobile App Preview"
+                  className="rounded-3xl shadow-2xl"
+                />
+                <div className="absolute -inset-4 bg-[#c2634b]/20 blur-3xl -z-10" />
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
+
 
       {/* FOOTER STRIP */}
       <div className="h-10 bg-[#c2634b]" />
