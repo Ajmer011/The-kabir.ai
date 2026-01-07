@@ -3,25 +3,30 @@
 import { useState } from "react";
 
 const faqItems = [
-  {
+ {
     title: "What is Project Kabir?",
-    content:
-      "Project Kabir is an initiative to document and showcase the rich cultural and historical heritage of Agra through interactive digital experiences.",
+    content: "Project Kabir is an initiative to document and showcase the rich cultural and historical heritage of Agra through interactive digital experiences. We aim to make history accessible, engaging, and educational for everyone.",
+    isOpen: true
   },
   {
     title: "Is the mobile app free to download?",
-    content:
-      "Yes, the Project Kabir mobile app is completely free to download and use.",
+    content: "Yes, the Project Kabir mobile app is completely free to download and use. Some premium features may require in-app purchases, but all core functionalities are available at no cost."
   },
   {
     title: "Do I need to create an account to use the map feature?",
-    content:
-      "Creating a free account allows you to save favorite monuments and routes.",
+    content: "While basic map browsing is available to all visitors, creating a free account allows you to save favorite monuments, create custom routes, and share your experiences with others."
   },
   {
-    title: "How accurate is the historical information?",
-    content:
-      "All content is thoroughly researched and verified by historians.",
+    title: "How accurate is the historical information provided?",
+    content: "All historical content on Project Kabir is thoroughly researched and verified by our team of historians and cultural experts. We strive for historical accuracy while making the content accessible and engaging."
+  },
+  {
+    title: "Can I contribute content to Project Kabir?",
+    content: "Yes! We welcome contributions from historians, researchers, and cultural enthusiasts. Please contact us through the form on this page to discuss potential collaboration opportunities."
+  },
+  {
+    title: "Are there guided tours available through the app?",
+    content: "Yes, our mobile app offers several curated audio tours for different historical sites in Agra. These guided experiences provide historical context, stories, and navigation assistance as you explore."
   },
 ];
 
@@ -45,7 +50,7 @@ export default function ContactPage() {
 
       {/* CONTACT SECTION */}
       <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 px-6">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 px-6 text-black">
           {/* INFO */}
           <div className="bg-gradient-to-br from-white to-[#fcf9f8] rounded-3xl shadow-xl p-10 hover:-translate-y-1 transition">
             <h2 className="text-3xl font-bold mb-6 border-b-4 inline-block border-[#c2634b]">
@@ -83,7 +88,7 @@ export default function ContactPage() {
 
           {/* FORM */}
           <div className="bg-gradient-to-br from-white to-[#fcf9f8] rounded-3xl shadow-xl p-10 hover:-translate-y-1 transition">
-            <h2 className="text-3xl font-bold mb-4 border-b-4 inline-block border-[#c2634b]">
+            <h2 className="text-3xl text-black font-bold mb-4 border-b-4 inline-block border-[#c2634b]">
               Send Us a Message
             </h2>
 
@@ -113,11 +118,11 @@ export default function ContactPage() {
 
       {/* FAQ */}
       <section className="py-24 bg-gray-50">
-        <h2 className="text-4xl font-bold text-center mb-12">
+        <h2 className="text-4xl font-bold text-center mb-12 text-black">
           Frequently Asked Questions
         </h2>
 
-        <div className="max-w-3xl mx-auto px-6 space-y-4">
+        <div className="max-w-3xl mx-auto px-6 space-y-4 text-black">
           {faqItems.map((f, i) => (
             <div
               key={i}

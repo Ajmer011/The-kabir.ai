@@ -34,7 +34,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-black/50" />
 
         <div className="relative z-10 max-w-4xl px-6 text-center">
-          <h1 className="text-5xl md:text-6xl font-extrabold mb-6">
+          <h1 className="text-5xl md:text-5xl font-extrabold mb-6">
             Step Into History & Timeless Heritage
           </h1>
           <p className="text-lg md:text-xl mb-10 opacity-90">
@@ -59,32 +59,77 @@ export default function HomePage() {
       </section>
 
       {/* FEATURES */}
-      <section className="py-24 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6 text-center">
-          <h2 className="text-4xl font-bold mb-16 text-black">
-            Explore Project Kabir
-          </h2>
+      {/* ===== Explore Project Kabir Section ===== */}
+<div className="w-full flex justify-center py-20 bg-white">
+  <div className="max-w-7xl w-full px-6">
+    
+    {/* Heading */}
+    <div className="text-center mb-14">
+      <h2 className="text-4xl font-bold text-gray-900">
+        Explore Project Kabir
+      </h2>
+      <div className="w-16 h-1 bg-orange-500 mx-auto my-4 rounded"></div>
+      <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+        Connecting the past with the present through interactive exploration and cultural storytelling.
+      </p>
+    </div>
 
-          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 text-black">
-            {[
-              "Historical Context",
-              "Interactive Map",
-              "Cultural Stories",
-              "Mobile App",
-            ].map((item) => (
-              <div
-                key={item}
-                className="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-3 hover:shadow-2xl transition"
-              >
-                <h3 className="text-xl font-semibold mb-4">{item}</h3>
-                <p className="text-gray-600">
-                  Immersive storytelling with historical accuracy.
-                </p>
-              </div>
-            ))}
-          </div>
+    {/* Cards */}
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      {/* Card 1 */}
+      <div className="bg-white rounded-2xl shadow-md p-8 text-center transition hover:shadow-xl">
+        <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-xl bg-orange-50 
+                        transform transition duration-500 hover:rotate-y-180">
+          ⏱️
         </div>
-      </section>
+        <h3 className="text-xl font-semibold mb-3 text-gray-950">Historical Context</h3>
+        <p className="text-gray-600">
+          Understand the rich history behind Agra's monuments and their cultural significance.
+        </p>
+      </div>
+
+      {/* Card 2 */}
+      <div className="bg-white rounded-2xl shadow-md p-8 text-center transition hover:shadow-xl">
+        <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-xl bg-orange-50 
+                        transform transition duration-500 hover:rotate-y-180">
+          🗺️
+        </div>
+        <h3 className="text-xl font-semibold mb-3  text-gray-950">Interactive Map</h3>
+        <p className="text-gray-600">
+          Navigate through an interactive map showcasing historical monuments and curated routes.
+        </p>
+      </div>
+
+      {/* Card 3 */}
+      <div className="bg-white rounded-2xl shadow-md p-8 text-center transition hover:shadow-xl">
+        <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-xl bg-orange-50 
+                        transform transition duration-500 hover:rotate-y-180">
+          ✨
+        </div>
+        <h3 className="text-xl font-semibold mb-3  text-gray-950">Cultural Stories</h3>
+        <p className="text-gray-600">
+          Discover untold stories and the cultural heritage preserved within these monuments.
+        </p>
+      </div>
+
+      {/* Card 4 */}
+      <div className="bg-white rounded-2xl shadow-md p-8 text-center transition hover:shadow-xl">
+        <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-xl bg-orange-50 
+                        transform transition duration-500 hover:rotate-y-180">
+          📱
+        </div>
+        <h3 className="text-xl font-semibold mb-3  text-gray-950">Mobile App</h3>
+        <p className="text-gray-600">
+          Continue exploring with our mobile app for an immersive on-the-go experience.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+{/* ===== End Section ===== */}
+
 
       {/* TIMELINE */}
             {/* HISTORICAL TIMELINE (NEW DESIGN) */}

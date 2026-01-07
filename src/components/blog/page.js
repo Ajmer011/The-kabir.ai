@@ -110,6 +110,21 @@ export default function Blogs() {
           Discover stories, insights, and information about Agra’s cultural heritage
         </p>
 
+       
+         {/* Search Bar */}
+    <div className="flex justify-center mb-12">
+      <div className="flex w-full max-w-3xl bg-white rounded-full overflow-hidden shadow-lg">
+        <input
+          type="text"
+          placeholder="Search articles..."
+          className="flex-1 px-6 py-4 text-gray-700 outline-none"
+        />
+        <button className="bg-[#c5664c] px-6 flex items-center justify-center">
+          🔍
+        </button>
+      </div>
+    </div> 
+
         {/* CATEGORY FILTER */}
         <div className="flex flex-wrap justify-center gap-3">
           {categories.map(cat => (
