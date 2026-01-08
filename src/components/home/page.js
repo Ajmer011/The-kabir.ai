@@ -134,98 +134,117 @@ export default function HomePage() {
       {/* TIMELINE */}
             {/* HISTORICAL TIMELINE (NEW DESIGN) */}
       <section className="py-24 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
+       <div className="bg-white py-20 px-4">
+  {/* Heading */}
+  <div className="text-center mb-20">
+    <h2 className="text-3xl font-semibold text-gray-800">
+      Historical Timeline
+    </h2>
+    <div className="w-12 h-1 bg-orange-500 mx-auto mt-3 mb-4 rounded"></div>
+    <p className="text-gray-500">
+      Key moments in rich historical past
+    </p>
+  </div>
 
-          {/* Heading */}
-          <div className="text-center mb-20">
-            <h2 className="text-4xl font-bold text-black">
-              Historical Timeline
-            </h2>
-            <div className="w-14 h-[3px] bg-[#c2634b] mx-auto my-4 text-black" />
-            <p className="text-gray-600">
-              Key moments in rich historical past
-            </p>
-          </div>
+  {/* Timeline */}
+  <div className="relative max-w-5xl mx-auto">
+    {/* Center vertical line */}
+    <div className="absolute left-1/2 top-0 h-full w-[2px] bg-gray-200 -translate-x-1/2"></div>
 
-          {/* Timeline */}
-          <div className="relative">
-            {/* Center Line */}
-            <div className="absolute left-1/2 top-0 h-full w-[2px] bg-gray-200 -translate-x-1/2 text-black" />
+    {/* ===== ITEM 1 ===== */}
+    <div className="relative flex items-center mb-24">
+      <div className="w-1/2"></div>
 
-            {/* ITEM 1 */}
-            <div className="relative mb-20 flex justify-end pr-10 text-black">
-              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6">
-                <span className="text-sm font-semibold text-[#c2634b]">
-                  1565
-                </span>
-                <h3 className="text-lg font-semibold mt-2">
-                  Construction of Agra Fort Begins
-                </h3>
-                <p className="text-gray-600 mt-2 text-sm">
-                  Emperor Akbar initiated the construction of the Agra Fort using
-                  red sandstone.
-                </p>
-              </div>
+      {/* Dot */}
+      <div className="absolute left-1/2 -translate-x-1/2 z-10">
+        <span className="block w-4 h-4 rounded-full bg-orange-500 border-4 border-orange-200"></span>
+      </div>
 
-              {/* Dot */}
-              <span className="absolute right-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
-            </div>
-
-            {/* ITEM 2 */}
-            <div className="relative mb-20 flex justify-start pl-10">
-              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6 text-black">
-                <span className="text-sm font-semibold text-[#c2634b]">
-                  1631
-                </span>
-                <h3 className="text-lg font-semibold mt-2">
-                  Taj Mahal Construction Begins
-                </h3>
-                <p className="text-gray-600 mt-2 text-sm">
-                  Shah Jahan began building the Taj Mahal as a memorial to his
-                  wife Mumtaz Mahal.
-                </p>
-              </div>
-
-              <span className="absolute left-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
-            </div>
-
-            {/* ITEM 3 */}
-            <div className="relative mb-20 flex justify-end pr-10">
-              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6 text-black">
-                <span className="text-sm font-semibold text-[#c2634b]">
-                  1648
-                </span>
-                <h3 className="text-lg font-semibold mt-2">
-                  Completion of Taj Mahal
-                </h3>
-                <p className="text-gray-600 mt-2 text-sm">
-                  The main mausoleum of the Taj Mahal was completed after
-                  17 years of construction.
-                </p>
-              </div>
-
-              <span className="absolute right-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
-            </div>
-
-            {/* ITEM 4 */}
-            <div className="relative flex justify-start pl-10">
-              <div className="w-full md:w-1/2 bg-white rounded-xl shadow-lg p-6 text-black">
-                <span className="text-sm font-semibold text-[#c2634b]">
-                  1658
-                </span>
-                <h3 className="text-lg font-semibold mt-2">
-                  Shah Jahan Imprisoned
-                </h3>
-                <p className="text-gray-600 mt-2 text-sm">
-                  Shah Jahan was imprisoned in Agra Fort by his son Aurangzeb,
-                  where he spent his final years.
-                </p>
-              </div>
-
-              <span className="absolute left-[-11px] top-6 h-5 w-5 rounded-full bg-[#c2634b] border-4 border-white shadow" />
-            </div>
-          </div>
+      {/* Card */}
+      <div className="w-1/2 pl-10">
+        <div className="bg-white shadow-lg rounded-xl p-6 text-center">
+          <p className="text-orange-500 font-semibold mb-2">1565</p>
+          <h3 className="text-lg font-semibold text-gray-800 mb-3">
+            Construction of Agra Fort Begins
+          </h3>
+          <p className="text-gray-600 text-sm">
+            Emperor Akbar initiated the construction of the Agra Fort using red sandstone.
+          </p>
         </div>
+      </div>
+    </div>
+
+    {/* ===== ITEM 2 ===== */}
+    <div className="relative flex items-center mb-24">
+      {/* Card */}
+      <div className="w-1/2 pr-10 flex justify-end">
+        <div className="bg-white shadow-lg rounded-xl p-6 text-center max-w-md">
+          <p className="text-orange-500 font-semibold mb-2">1631</p>
+          <h3 className="text-lg font-semibold text-gray-800 mb-3">
+            Taj Mahal Construction Begins
+          </h3>
+          <p className="text-gray-600 text-sm">
+            Shah Jahan began building the Taj Mahal as a memorial to his wife Mumtaz Mahal.
+          </p>
+        </div>
+      </div>
+
+      {/* Dot */}
+      <div className="absolute left-1/2 -translate-x-1/2 z-10">
+        <span className="block w-4 h-4 rounded-full bg-orange-500 border-4 border-orange-200"></span>
+      </div>
+
+      <div className="w-1/2"></div>
+    </div>
+
+    {/* ===== ITEM 3 ===== */}
+    <div className="relative flex items-center mb-24">
+      <div className="w-1/2"></div>
+
+      {/* Dot */}
+      <div className="absolute left-1/2 -translate-x-1/2 z-10">
+        <span className="block w-4 h-4 rounded-full bg-orange-500 border-4 border-orange-200"></span>
+      </div>
+
+      {/* Card */}
+      <div className="w-1/2 pl-10">
+        <div className="bg-white shadow-lg rounded-xl p-6 text-center">
+          <p className="text-orange-500 font-semibold mb-2">1648</p>
+          <h3 className="text-lg font-semibold text-gray-800 mb-3">
+            Completion of Taj Mahal
+          </h3>
+          <p className="text-gray-600 text-sm">
+            The main mausoleum of the Taj Mahal was completed after 17 years of construction.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    {/* ===== ITEM 4 ===== */}
+    <div className="relative flex items-center">
+      {/* Card */}
+      <div className="w-1/2 pr-10 flex justify-end">
+        <div className="bg-white shadow-lg rounded-xl p-6 text-center max-w-md">
+          <p className="text-orange-500 font-semibold mb-2">1658</p>
+          <h3 className="text-lg font-semibold text-gray-800 mb-3">
+            Shah Jahan Imprisoned
+          </h3>
+          <p className="text-gray-600 text-sm">
+            Shah Jahan was imprisoned in Agra Fort by his son Aurangzeb, where he spent his last years.
+          </p>
+        </div>
+      </div>
+
+      {/* Dot */}
+      <div className="absolute left-1/2 -translate-x-1/2 z-10">
+        <span className="block w-4 h-4 rounded-full bg-orange-500 border-4 border-orange-200"></span>
+      </div>
+
+      <div className="w-1/2"></div>
+    </div>
+  </div>
+</div>
+
       </section>
 
 
